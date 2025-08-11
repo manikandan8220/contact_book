@@ -15,9 +15,11 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = 'replace-this-with-your-own-secret-key'
-DEBUG = False
 
- ALLOWED_HOSTS =['contact-book-15.onrender.com']
+
+DEBUG = True
+
+ALLOWED_HOSTS = ['*']
 
 INSTALLED_APPS = [
     'django.contrib.admin',
