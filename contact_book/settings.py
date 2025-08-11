@@ -75,10 +75,6 @@ TIME_ZONE = 'UTC'
 USE_I18N = True
 USE_TZ = True
 
-# ✅ Static files settings
-STATIC_URL = '/static/'
-STATICFILES_DIRS = [BASE_DIR / "static"]  # Development
-STATIC_ROOT = BASE_DIR / "staticfiles"    # Production collectstatic
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
